@@ -1,0 +1,86 @@
+[
+  {
+    "id": "S-ORPHAN",
+    "title": "Orphaned leaver accounts",
+    "situation": "HR termination feed and the application removal step did not line up in an application holding sensitive or customer data.",
+    "task": "TODO: edit with my real details",
+    "action": "Identified 40 orphaned leaver accounts and had them removed, keeping the evidence",
+    "result": "All 40 accounts were removed within a day",
+    "metrics": "40 accounts, removed within a day",
+    "skills": [
+      "IAM",
+      "joiner-mover-leaver",
+      "deprovisioning",
+      "access review",
+      "remediation"
+    ],
+    "frameworks": []
+  },
+  {
+    "id": "S-PROV",
+    "title": "Provisioning at scale",
+    "situation": "TODO: edit with my real details",
+    "task": "Provision and deprovision access within a 2-day SLA",
+    "action": "Processed provisioning and deprovisioning requests in SailPoint",
+    "result": "TODO: edit with my real details",
+    "metrics": "about 200 requests per week, 2-day SLA",
+    "skills": [
+      "SailPoint",
+      "provisioning",
+      "deprovisioning",
+      "SLA",
+      "IAM"
+    ],
+    "frameworks": []
+  },
+  {
+    "id": "S-AI",
+    "title": "Generative AI risk review",
+    "situation": "Internal generative AI workflows needed a risk review.",
+    "task": "TODO: edit with my real details",
+    "action": "Reviewed 25 internal generative AI workflows and validated AI output against source evidence, which caught a misread date",
+    "result": "18 of 24 findings were resolved",
+    "metrics": "25 workflows reviewed, 18 of 24 findings resolved",
+    "skills": [
+      "generative AI",
+      "AI risk",
+      "risk assessment",
+      "remediation",
+      "governance"
+    ],
+    "frameworks": []
+  },
+  {
+    "id": "S-TEMPLATE",
+    "title": "Standardized testing templates",
+    "situation": "TODO: edit with my real details",
+    "task": "TODO: edit with my real details",
+    "action": "Reused standardized test templates, test steps and work paper formats across testing cycles and audits",
+    "result": "Rework fell by 90% and evidence stayed consistent for auditors",
+    "metrics": "90% less rework",
+    "skills": [
+      "work papers",
+      "control testing",
+      "audit"
+    ],
+    "frameworks": []
+  },
+  {
+    "id": "S-AUDIT",
+    "title": "SOX/SOC and exam support",
+    "situation": "TODO: edit with my real details",
+    "task": "TODO: edit with my real details",
+    "action": "Supported SOX/SOC and regulatory exams with control design and operating effectiveness testing and walkthroughs",
+    "result": "TODO: edit with my real details",
+    "metrics": "",
+    "skills": [
+      "SOX",
+      "SOC",
+      "control testing",
+      "walkthrough",
+      "audit",
+      "work papers"
+    ],
+    "frameworks": []
+  }
+]
